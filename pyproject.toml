@@ -13,7 +13,7 @@ dependencies = [
   "colour==0.1.5",
   "docopt-ng==0.9.0",
   "feedgen==1.0.0",
-  "idna==2.10",
+  "idna==3.7",
   "jinja2==3.1.6",
   "markdown==3.10.2",
   "markupsafe==3.0.3",
